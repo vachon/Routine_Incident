@@ -1,0 +1,21 @@
+[13100:40612:0708/144206.220:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[13100:25372:0708/144206.459:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[13100:40612:0708/144206.550:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[31092:4728:0708/144211.189:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-3150C2C1CCF2C9D868AE9D36C6862CDF will be ignored
+[13100:28284:0708/155720.734:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:28564:0708/155720.749:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:28284:0708/155725.738:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:29796:0708/155725.775:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:28284:0708/155735.741:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:29796:0708/155735.784:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:28284:0708/155755.745:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:28564:0708/155755.820:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:28284:0708/164554.787:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:29796:0708/164554.801:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:28284:0708/164559.791:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:29796:0708/164559.815:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:28284:0708/164609.795:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:29796:0708/164609.823:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:14888:0708/164629.799:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27848:29796:0708/164629.827:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[13100:40612:0708/174752.811:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
